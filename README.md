@@ -6,3 +6,7 @@ Application web permettant d'ajouter des tâches, de les marquer comme terminée
 | M2 - CSS | `feature-css` | `style.css` | Moi |
 | M3 - JavaScript | `feature-js` | `script.js` | Moi |
 | M4 - Intégration | `feature-readme` | `README.md` | Moi|
+## Lancement avec Docker Compose
+
+```bash
+docker compose up -d --build
